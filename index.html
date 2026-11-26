@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marcio Eduardo | Analista de Dados</title>
+<meta name="description" content="Currículo online de Marcio Eduardo: analista de dados, banco de dados, Python, suporte técnico e infraestrutura.">
+<style>
+  :root{
+    --bg:#f7f8fa; --card:#ffffff; --text:#1c2230; --muted:#5b6475;
+    --accent:#2563eb; --accent-soft:#e8efff; --border:#e3e7ee;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0f141d; --card:#171e2b; --text:#e8ecf3; --muted:#9aa5b8;
+      --accent:#6ea0ff; --accent-soft:#1d2a45; --border:#273146;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    line-height:1.6;
+  }
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:860px; margin:0 auto; padding:0 20px}
+
+  header{padding:56px 0 32px}
+  .hero{display:flex; gap:28px; align-items:center; flex-wrap:wrap}
+  .avatar{
+    width:144px; height:144px; border-radius:50%; flex-shrink:0;
+    border:3px solid var(--accent); background:var(--accent-soft); overflow:hidden;
+  }
+  .avatar img{width:100%; height:100%; object-fit:cover; object-position:center; display:block}
+  .badge{display:inline-block; margin:0 0 14px; font-size:13px; font-weight:600;
+    color:#15803d; background:#dcfce7; padding:4px 12px; border-radius:999px}
+  @media (prefers-color-scheme: dark){ .badge{color:#86efac; background:#14341f} }
+  h1{margin:0; font-size:clamp(28px,5vw,40px); line-height:1.15}
+  .role{margin:6px 0 14px; color:var(--muted); font-size:18px}
+  .hero > div:last-child{flex:1 1 300px; min-width:0}
+  .card > p:first-child{margin-top:0}
+  .links{display:flex; gap:10px; flex-wrap:wrap}
+  .btn{
+    display:inline-block; padding:8px 16px; border-radius:999px;
+    border:1px solid var(--accent); font-size:14px; font-weight:600;
+  }
+  .btn.primary{background:var(--accent); color:#fff}
+  .btn.primary:hover,.btn:hover{text-decoration:none; opacity:.88}
+
+  nav{
+    position:sticky; top:0; z-index:5; background:var(--bg);
+    border-bottom:1px solid var(--border);
+  }
+  nav .wrap{display:flex; gap:20px; overflow-x:auto; padding:12px 20px}
+  nav a{color:var(--muted); font-size:14px; font-weight:600; white-space:nowrap}
+  nav a:hover{color:var(--accent); text-decoration:none}
+
+  section{padding:36px 0 8px}
+  h2{
+    font-size:22px; margin:0 0 18px; padding-bottom:8px;
+    border-bottom:2px solid var(--accent-soft);
+  }
+  .card{
+    background:var(--card); border:1px solid var(--border);
+    border-radius:14px; padding:20px 22px; margin-bottom:16px;
+  }
+  .card h3{margin:0; font-size:17px}
+  .meta{color:var(--muted); font-size:14px; margin:2px 0 10px}
+  .card ul{margin:0; padding-left:20px}
+  .card li{margin:4px 0}
+  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px}
+  .chips{display:flex; flex-wrap:wrap; gap:8px}
+  .chip{
+    background:var(--accent-soft); color:var(--accent);
+    padding:5px 12px; border-radius:999px; font-size:14px; font-weight:600;
+  }
+  .group-title{font-size:14px; color:var(--muted); margin:14px 0 8px; font-weight:600}
+  .group-title:first-child{margin-top:0}
+
+  footer{padding:40px 0 56px; color:var(--muted); font-size:14px; text-align:center}
+
+  @media print{
+    nav,.links{display:none}
+    body{background:#fff; color:#000}
+    .card{break-inside:avoid; border-color:#ccc}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hero">
+    <div class="avatar">
+      <img src="foto.jpg" alt="Foto de Marcio Eduardo">
+    </div>
+    <div>
+      <h1>Marcio Eduardo</h1>
+      <p class="role">Analista de dados | Banco de dados | Python | Suporte Técnico &amp; Infraestrutura</p>
+      <span class="badge">Aberto a oportunidades</span><br>
+      <div class="links">
+        <a class="btn primary" href="mailto:ec_marcio@msn.com">Enviar e-mail</a>
+        <a class="btn" href="https://www.linkedin.com/in/marcioenc" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/Coelho-dev99" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#sobre">Sobre</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#experiencia">Experiência</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#formacao">Formação</a>
+    <a href="#certificacoes">Certificações</a>
+    <a href="#cursos">Cursos</a>
+    <a href="#contato">Contato</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section id="sobre">
+    <h2>Sobre mim</h2>
+    <div class="card">
+      <p>Sou formado em Sistemas de Informação pela UPIS-DF e pós-graduado em Banco de Dados pela FASUL. Possuo mais de 5 anos de experiência em suporte técnico, infraestrutura e atendimento em ambientes corporativos.</p>
+      <p style="margin-bottom:0">Atualmente, direciono minha carreira para a área de Análise de Dados, aprimorando meus conhecimentos em Python, Banco de Dados e Power BI, com foco no desenvolvimento de habilidades analíticas, tratamento de dados e geração de informações que apoiem a tomada de decisões.</p>
+    </div>
+  </section>
+
+  <section id="projetos">
+    <h2>Projetos</h2>
+    <div id="lista-projetos"></div>
+  </section>
+
+  <section id="experiencia">
+    <h2>Experiência profissional</h2>
+
+    <div class="card">
+      <h3>Analista de Atendimento Presencial N2</h3>
+      <div class="meta">BACEN – CTC · Maio 2024 – Agosto 2026</div>
+      <ul>
+        <li>Atendimento presencial de segundo nível para resolução de incidentes</li>
+        <li>Suporte a sistemas corporativos, aplicações internas e ferramentas do Bacen</li>
+        <li>Diagnóstico e solução de problemas de hardware, software, acessos e infraestrutura</li>
+        <li>Suporte em ambientes Microsoft 365, Azure, AD, Teams e nuvem</li>
+        <li>Instalação, configuração e manutenção de estações de trabalho</li>
+        <li>Análise, elaboração de laudos e validação de soluções para resolução de incidentes</li>
+        <li>Criação e atualização de documentação técnica e procedimentos operacionais</li>
+        <li>Atuação em conformidade com SLAs, buscando eficiência nos serviços</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Analista de Suporte Remoto N1</h3>
+      <div class="meta">BACEN – CTC · Dezembro 2021 – Abril 2024</div>
+      <ul>
+        <li>Atendimento e suporte técnico de primeiro nível a usuários internos</li>
+        <li>Suporte remoto com Teams e ferramentas de acesso remoto</li>
+        <li>Suporte a ambiente Microsoft 365, Azure, AD e Teams</li>
+        <li>Diagnóstico de incidentes de hardware, software e redes</li>
+        <li>Orientação a usuários sobre o uso de sistemas internos</li>
+        <li>Identificação de problemas e escalonamento para equipes especializadas</li>
+        <li>Cumprimento de SLAs para maior eficiência</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Analista de Suporte Júnior</h3>
+      <div class="meta">TJDFT – ALGAR Tech · Junho 2021 – Novembro 2021</div>
+      <ul>
+        <li>Suporte técnico a usuários e sistemas do TJDFT</li>
+        <li>Atendimento, análise e resolução de incidentes de software, redes e acessos internos</li>
+        <li>Suporte e administração básica em Windows Server, AD, Exchange e Azure</li>
+        <li>Apoio em gestão de redes, permissões e contas de usuários corporativos</li>
+        <li>Acompanhamento de chamados e direcionamento para equipes específicas</li>
+        <li>Participação em melhorias de processos e suporte à infraestrutura</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Técnico em Informática</h3>
+      <div class="meta">Freelancer · Novembro 2020 – Maio 2021</div>
+      <ul>
+        <li>Formatação e configuração de computadores e notebooks</li>
+        <li>Instalação e atualização de sistemas operacionais, drivers e softwares</li>
+        <li>Manutenção preventiva e corretiva de hardware</li>
+        <li>Backups, restauração de imagem e de dados</li>
+        <li>Diagnóstico e correção de falhas em sistemas</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Auxiliar e Suporte Técnico</h3>
+      <div class="meta">ADM Regional – SEPLAG · Fevereiro 2018 – Fevereiro 2020</div>
+      <ul>
+        <li>Apoio em pesquisas e levantamentos técnicos sobre sistemas e redes</li>
+        <li>Coleta de dados e requisitos para melhorias em ambientes tecnológicos</li>
+        <li>Suporte em operações e testes de sistemas internos</li>
+        <li>Apoio na manutenção da infraestrutura e organização de equipamentos de informática</li>
+        <li>Suporte a usuários e acompanhamento de demandas técnicas</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="habilidades">
+    <h2>Habilidades</h2>
+    <div class="card">
+      <div class="group-title">Dados e desenvolvimento</div>
+      <div class="chips">
+        <span class="chip">Python</span><span class="chip">SQL</span><span class="chip">PostgreSQL</span>
+        <span class="chip">Banco de Dados</span><span class="chip">ETL</span><span class="chip">Power BI</span>
+        <span class="chip">Excel</span><span class="chip">Git / GitHub</span>
+      </div>
+      <div class="group-title">Infraestrutura e suporte</div>
+      <div class="chips">
+        <span class="chip">Windows</span><span class="chip">Microsoft 365</span><span class="chip">Active Directory</span>
+        <span class="chip">Azure</span><span class="chip">Redes</span><span class="chip">Hardware</span>
+        <span class="chip">Help Desk</span><span class="chip">RDP</span><span class="chip">ITIL</span>
+        <span class="chip">Backup</span><span class="chip">Diagnóstico</span>
+      </div>
+      <div class="group-title">Gestão e comportamento</div>
+      <div class="chips">
+        <span class="chip">Capacidade analítica</span><span class="chip">Metodologia Ágil</span><span class="chip">Comunicação</span><span class="chip">Documentação técnica</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="formacao">
+    <h2>Formação acadêmica</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Sistemas de Informação</h3>
+        <div class="meta">Faculdade UPIS – União Pioneira de Integração Social · 2017 – 2021</div>
+        <span class="chip">Graduação</span>
+      </div>
+      <div class="card">
+        <h3>Especialização em Banco de Dados</h3>
+        <div class="meta">Faculdade FASUL Educacional · 2025 – 2026</div>
+        <span class="chip">Pós-graduação</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificacoes">
+    <h2>Certificações</h2>
+    <div class="card">
+      <ul>
+        <li><strong>Scrum Foundation Professional</strong> (CertiProf) · jan/2021</li>
+        <li><strong>ISO 9001 Quality Management Systems Associate</strong> (SkillFront) · mar/2021</li>
+        <li><strong>ISO/IEC 27001 Information Security Associate</strong> (SkillFront) · mar/2021</li>
+        <li><strong>HDI – DAST</strong> (HDI Certified) · jun/2021</li>
+        <li><strong>Fundamentos da Lei Geral de Proteção de Dados</strong> (CertiProf) · dez/2021</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="cursos">
+    <h2>Cursos</h2>
+    <div class="card">
+      <ul>
+        <li><a href="https://www.udemy.com/course/gsti-itsm-esm-dpsm-foundation-do-zero-ao-exame-oficial-certificacao/" target="_blank" rel="noopener">ITSM 4 – Foundation</a></li>
+        <li><a href="https://www.udemy.com/course/md-102-endpoint-administrator-o/" target="_blank" rel="noopener">MD-102: Endpoint Administrator</a></li>
+        <li><a href="https://www.udemy.com/course/formacao-em-ciencia-de-dados/" target="_blank" rel="noopener">Formação Plena em Análise e Ciência de Dados</a></li>
+        <li><a href="https://www.udemy.com/course/dados-do-zero-excel-sql-python-e-aws-com-projetos-reais/" target="_blank" rel="noopener">Dados do Zero: Excel, SQL, Python e AWS com Projetos Reais</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <div class="card">
+      <p style="margin-top:0">Brasília – DF</p>
+      <div class="links">
+        <a class="btn primary" href="mailto:ec_marcio@msn.com">ec_marcio@msn.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/marcioenc" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/Coelho-dev99" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© <span id="ano"></span> Marcio Eduardo</div>
+</footer>
+<script src="projetos.js"></script>
+<script>
+  document.getElementById('ano').textContent = new Date().getFullYear();
+  carregarProjetos('projetos.json', document.getElementById('lista-projetos'));
+</script>
+</body>
+</html>
