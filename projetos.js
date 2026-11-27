@@ -14,7 +14,15 @@ function linkSeguro(url) {
   return /^https?:\/\//i.test(u) ? escapar(u) : '';
 }
 
+// Aceita http(s) ou caminho relativo simples (ex.: imagens/dash.png), sem "..".
+function imagemSegura(src) {
+  const u = String(src == null ? '' : src).trim();
+  if (/^https?:\/\//i.test(u)) return escapar(u);
+  return /^[\w\-./]+$/.test(u) && !u.includes('..') && !u.startsWith('/') ? escapar(u) : '';
+}
+
 function renderProjeto(p) {
+  const imagem = imagemSegura(p.imagem);
   const tecnologias = Array.isArray(p.tecnologias) ? p.tecnologias : [];
   const chips = tecnologias.map(t => `<span class="chip">${escapar(t)}</span>`).join('');
   const repo = linkSeguro(p.repo);
@@ -24,6 +32,7 @@ function renderProjeto(p) {
     demo ? `<a class="btn primary" href="${demo}" target="_blank" rel="noopener">Demo</a>` : ''
   ].join('');
   return `<article class="card">
+  ${imagem ? `<img class="projeto-img" src="${imagem}" alt="${escapar(p.nome)}" loading="lazy">` : ''}
   <h3>${escapar(p.nome)}</h3>
   <p>${escapar(p.descricao)}</p>
   ${chips ? `<div class="chips">${chips}</div>` : ''}

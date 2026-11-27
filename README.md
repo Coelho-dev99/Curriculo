@@ -24,7 +24,7 @@ Página única com currículo e portfólio de projetos, hospedada no GitHub Page
 
 ## Adicionar um projeto
 
-Abra `projetos.json` e acrescente um bloco como este (separe os projetos por vírgula; `tecnologias` e `demo` são opcionais):
+Abra `projetos.json` e acrescente um bloco como este (separe os projetos por vírgula; `tecnologias`, `demo` e `imagem` são opcionais):
 
 ```json
 [
@@ -32,11 +32,14 @@ Abra `projetos.json` e acrescente um bloco como este (separe os projetos por ví
     "nome": "Portal Lab",
     "descricao": "Loja virtual feita com Flask e PostgreSQL.",
     "tecnologias": ["Python", "Flask", "PostgreSQL"],
+    "imagem": "imagens/portal-lab.png",
     "repo": "https://github.com/Coelho-dev99/Portallab",
     "demo": "https://exemplo.com"
   }
 ]
 ```
+
+Para a `imagem`, coloque o print na pasta `imagens/` e use o caminho `imagens/nome-do-arquivo.png`.
 
 Enquanto a lista estiver vazia (`[]`), a página mostra "Projetos em andamento".
 

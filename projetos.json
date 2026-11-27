@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "nome": "Dashboard de Análise de Vendas",
+    "descricao": "Dashboard em Power BI com a análise de vendas de jan a dez/2025: faturamento de R$ 949,73 mil, 600 pedidos e margem de 29,3%. Inclui 7 medidas em DAX (faturamento, lucro, margem, ticket médio, entre outras), modelo de dados com tabela Calendário, filtros por região, mês, categoria e canal, e insights de negócio, como o peso de Informática e Eletrônicos (82% do faturamento) e a margem alta dos acessórios (48,6%).",
+    "tecnologias": ["Power BI", "DAX", "Modelagem de dados", "Excel"],
+    "imagem": "imagens/dashboard-vendas.png",
+    "repo": "https://github.com/Coelho-dev99/Dashboard-Analise-Vendas"
+  }
+]
